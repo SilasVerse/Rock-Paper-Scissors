@@ -12,3 +12,8 @@ A simple yet interactive Rock-Paper-Scissors game built with JavaScript, HTML, a
 - Real-time score tracking and round results
 
 - Reset functionality to restart the game
+
+
+## 🎮 Live Demo
+
+👉 [Play Rock Paper Scissors](https://SilasVerse.github.io/Rock-Paper-Scissors)
